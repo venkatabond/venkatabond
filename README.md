@@ -1,17 +1,24 @@
 <h1>Hey, I'm Venkata <br/><a href="https://github.com/venkatabond">Programmer</a>, <a href="https://www.linkedin.com/in/venkata-bondalapati/">Data Engineer</a> </h1>
 
-<h2>👨‍💻 My Projects:</h2>
+<h2>👨‍💻 Featured Projects</h2>
 
 - <b>Handwritten Character Recognition using Neural Networks</b>
 - <b>Fraud Detection in Financial Transactions</b>
 
+<h2>🔭 About Me</h2>
+A Data Enthusiast with a Masters Degree in Computer Science from University of Texas at Arlington. I thrive to bring meaning from raw data—because data beats emotions.
 
-# 🔭 About Me:
-A Data Enthusiast with a Masters Degree in Computer Science from Univeristy of Texas at Arlington. I thrive to bring meaning from the Raw data, beacuse Data beats Emoitons.
+- 🌱 **Currently learning:** Cloud architecture & real-time data pipelines
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/venkata-bondalapati/) · [GitHub](https://github.com/venkatabond)
+
+<h2>🔗 Connect with me</h2>
 <div id="header" align="left">
   <a href="https://linkedin.com/in/venkata-bondalapati">
-      <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-    </a>
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+  </a>
+  <a href="https://github.com/venkatabond">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge"/>
+  </a>
 </div>
 
 # 💻 Technologies:
@@ -42,11 +49,26 @@ A Data Enthusiast with a Masters Degree in Computer Science from Univeristy of T
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=venkatabond&theme=dark" alt="venkatabond" />
 </p>
 
+<p>
+  <img src="https://github-profile-trophy.vercel.app/?username=venkatabond&theme=darkhub&no-frame=true&no-bg=true" alt="venkatabond" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/venkatabond/venkatabond/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/venkatabond/venkatabond/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/venkatabond/venkatabond/output/github-contribution-grid-snake.svg" />
+</picture>
+
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=venkatabond&label=Profile%20views&color=018de4&style=flat" alt="venkatabond" />
 </p>
 
+<details>
+  <summary><b>💬 Random dev quote</b></summary>
+  <br/>
+  <img src="https://github-readme-quote.vercel.app/api?type=horizontal&theme=dark" alt="Random quote" />
+</details>
 
 <!--
 **venkatabond/venkatabond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
