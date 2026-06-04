@@ -1,4 +1,4 @@
-<h1>Hey, I'm Susanth <br/><a href="https://github.com/venkatabond">Programmer</a>, <a href="https://www.linkedin.com/in/venkata-bondalapati/">Data Engineer</a> </h1>
+<h1>Hey, I'm Susanth <br/><a href="https://github.com/susanth-b">Programmer</a>, <a href="https://www.linkedin.com/in/venkata-bondalapati/">Data Engineer</a> </h1>
 
 <h2>👨‍💻 My Projects:</h2>
 
