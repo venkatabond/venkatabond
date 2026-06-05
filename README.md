@@ -35,21 +35,21 @@ A Data Enthusiast with a Masters Degree in Computer Science from Univeristy of T
 
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=venkatabond&show_icons=true&theme=dark&locale=en" alt="venkatabond" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=susanth-b&show_icons=true&theme=dark&locale=en" alt="susanth-b" />
 </p>
 
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=venkatabond&theme=dark" alt="venkatabond" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=susanth-b&theme=dark" alt="susanth-b" />
 </p>
 
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=venkatabond&label=Profile%20views&color=018de4&style=flat" alt="venkatabond" />
+  <img src="https://komarev.com/ghpvc/?username=susanth-b&label=Profile%20views&color=018de4&style=flat" alt="susanth-b" />
 </p>
 
 
 <!--
-**venkatabond/venkatabond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**susanth-b/susanth-b** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
