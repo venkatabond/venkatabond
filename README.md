@@ -10,7 +10,7 @@
     </a>
   </p>
   <p>
-    <img src="https://komarev.com/ghpvc/?username=venkatabond&label=Profile%20views&color=018de4&style=flat" alt="venkatabond" />
+    <img src="https://komarev.com/ghpvc/?username=susanth-b&label=Profile%20views&color=018de4&style=flat" alt="susanth-b" />
   </p>
 </div>
 
@@ -94,9 +94,9 @@
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=venkatabond&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="venkatabond stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=susanth-b&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="susanth-b stats"/>
   &nbsp;
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=venkatabond&theme=tokyonight" alt="venkatabond streak"/>
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=susanth-b&theme=tokyonight" alt="susanth-b streak"/>
 </div>
 
 ---
